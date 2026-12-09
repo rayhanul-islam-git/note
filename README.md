@@ -2,6 +2,9 @@
 
 A clean, minimal, bilingual (**বাংলা + English**) weekly study planner built for Web and Android.
 
+- **Live Website (Vercel):** https://note-study-planner.vercel.app
+- **Android APK (v1.0.0):** https://github.com/rayhanul-islam-git/note/releases/download/v1.0.0/Note.apk
+
 ## Features
 - **Monday – Sunday Weekly Schedule**: Organize study subjects day-by-day across the entire week (`Day View` and `Full Week` grid).
 - **Daily Subject Goals & Notes**: Add daily study goals under each subject with optional notes and target study minutes.
