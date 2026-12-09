@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean white bookmark card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28C34,24.686 36.686,22 40,22H68C71.314,22 74,24.686 74,28V82C74,83.62 72.18,84.58 70.84,83.67L54,72.2L37.16,83.67C35.82,84.58 34,83.62 34,82V28Z" />
+    <!-- Crisp indigo checkmark inside bookmark -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M45,49 L51.5,55.5 L64,42" />
+</vector>

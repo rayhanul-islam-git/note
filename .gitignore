@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Android & Capacitor build / signing artifacts
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.jks
+*.keystore
+keystore.properties
+Note.apk
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
